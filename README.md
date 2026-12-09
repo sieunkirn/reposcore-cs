@@ -1,4 +1,13 @@
 # reposcore-cs
+
+> 오픈소스 수업의 GitHub PR과 이슈 기여도를 계산하는 C# CLI의 개인 포크입니다.
+
+**아카이브** · [원본 프로젝트](https://github.com/oss2025hnu/reposcore-cs)
+
+## 주요 내용
+
+- .NET 8 기반 콘솔 도구이며 실행 예시와 배점 규칙을 아래에서 확인할 수 있습니다.
+
 A CLI for scoring student participation in an open-source class repo, implemented in C#.
 
 **주의**: 처음 만들 때 dotnet 7.0으로 환경을 설정했다 8.0으로 설정을 바꿨기 때문에 그 이전에 Codespace를 생성한 경우 코드스페이스 vscode 에디터에서 `Ctrl-Shift-P`를 누르고 rebuild로 검색해서 Codespace rebuild를 선택하면 8.0 환경으로 다시 가상머신이 만들어집니다. (단, 기존에 컨테이너 안에 있는 파일들은 깃헙에 push하지 않은 내용들 중에 필요한 게 있으면 혹시 모르니 백업해 놓아야 ...)
@@ -86,5 +95,3 @@ xUnit, NUnit, MSTest 등 테스트 프레임워크; Windows, macOS, Linux 플랫
 ## [Octokit 가이드](docs/octokit_guide.md)
 
 ## [포크 동기화 가이드](docs/fork_sync_guide.md)
-
-
